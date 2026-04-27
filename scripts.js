@@ -137,3 +137,11 @@ console.log(arrayLike.length);
 
 console.log(Array.isArray(arrayLike));
 console.log(arrayLike instanceof Object);
+
+
+function Args(){
+    console.log(arguments);     
+};
+
+Args(1,2,3,4,5);
+
