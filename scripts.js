@@ -123,3 +123,16 @@ numbers.copyWithin(0,5,10);
 // let newArray=array.with(1,10);
 // console.log(newArray);
 // console.log(array);
+
+// learning about the array like
+
+const arrayLike={
+    0:"Tebogo",
+    1:"Mpho", 
+    length:2
+};
+
+console.log(arrayLike[0]);
+console.log(arrayLike.length);
+
+console.log(Array.isArray(arrayLike));
