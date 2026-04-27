@@ -136,3 +136,4 @@ console.log(arrayLike[0]);
 console.log(arrayLike.length);
 
 console.log(Array.isArray(arrayLike));
+console.log(arrayLike instanceof Object);
